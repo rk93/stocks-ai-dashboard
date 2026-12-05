@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Private portfolio tools and transparent, evidence-backed investment research."
+    />
+    <title>Northstar · Investment research</title>
+    <link rel="stylesheet" href="assets/app.css" />
+    <link rel="stylesheet" href="assets/quant-lab.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <aside>
+      <a class="brand" href="#overview"
+        ><span class="mark">✳</span> northstar<span class="beta"
+          >RESEARCH</span
+        ></a
+      >
+      <p class="eyebrow">YOUR INVESTMENT WORKSPACE</p>
+      <nav aria-label="Main navigation">
+        <a href="#overview">◫ <span>Overview</span></a
+        ><a href="#discover">⌕ <span>Discover</span></a
+        ><a href="#portfolio">◉ <span>My Portfolio</span></a
+        ><a href="#lab">▥ <span>Strategy Lab</span></a
+        ><a href="#insights">✧ <span>Insights</span></a>
+      </nav>
+      <div class="side-foot">
+        <span class="dot"></span> Local-first. Yours by design.
+        <p>Your holdings stay in this browser.</p>
+        <button id="theme">Toggle light mode</button
+        ><a href="options-skew.html">Advanced options workspace ↗</a>
+      </div>
+    </aside>
+    <div class="shell">
+      <header>
+        <div class="breadcrumb">
+          Workspace <span>/</span> <b id="crumb">Overview</b>
+        </div>
+        <button id="search-open">⌕ Find a stock <kbd>/</kbd></button
+        ><span class="avatar" aria-label="Local profile">You</span>
+      </header>
+      <main id="main" tabindex="-1">
+        <div class="skeleton">
+          Loading published research and your private workspace…
+        </div>
+      </main>
+      <footer>
+        Research, with perspective.
+        <span>Educational research · No live trading · Capital at risk</span>
+      </footer>
+    </div>
+    <dialog id="modal">
+      <button id="close-modal" class="close" aria-label="Close dialog">
+        ×
+      </button>
+      <div id="modal-body"></div>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="assets/app.mjs"></script>
+  </body>
+</html>
